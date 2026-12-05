@@ -1,0 +1,15 @@
+{
+  "name": "dsh-preset-general-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Declares the `通用助手` Agent preset: the standard tool surface plus the persona migrated from the legacy $DSH_HOME/.agent-presets/soul-assistant declaration.",
+  "license": "MIT",
+  "files": [
+    "preset.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./preset.patch.yml"
+    }
+  }
+}
